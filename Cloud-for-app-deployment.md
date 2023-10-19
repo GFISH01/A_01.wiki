@@ -1,4 +1,4 @@
-cloud for app deployment ที่เลือกใช้คือ github pages <br>
+Cloud for app deployment ที่เลือกใช้คือ github pages <br>
 การสร้าง<br>
 1.ให้เข้าไปที่ github.com <br> 
 ![image](https://github.com/GFISH01/A_01/assets/141522516/1986daa4-9306-4895-a363-f1c4584b95c5)<br>
