@@ -1,15 +1,15 @@
-development framework ที่เลือกใช้คือ vue.js <br>
+Development framework ที่เลือกใช้คือ Next.js <br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/ec81a421-9c22-4f25-a1b9-66af90a9e881) <br>
 วิธีการติดตั้ง <br>
 1.ให้ทำการติดตั้ง node.js ก่อน โดยเข้าไปโหลดที่ https://nodejs.org/en <br>
-2.เมื่อทำการติดตั้ง node.js เสร็จแล้ว ให้พิมพ์คำสั่ง npm create vue@latest บน terminal จากนั้นกด enter <br>
-3.จากนั้นตัว terminal จะถามว่าต้องการ install package ไหม โดยให้ตอบ y
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/a5d89993-0347-434a-aa2f-8e095f08fd24) <br>
-4.เมื่อ install package เสร็จแล้ว terminal จะให้เรากรอกข้อมูลและเพิ่ม library ต่างๆ <br>
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/9dfef87b-c85c-4ad6-be13-4cfb1ec47ed9) <br>
-5.เมื่อกรอกข้อมูลและเลือก library เสร็จแล้ว terminal จะแสดงชุดคำสั่งขึ้นมา จากนั้นให้รันชุดคำสั่งดังกล่าว <br>
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/763f9da4-5e8b-44ec-b871-626d43b17094) <br>
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/4bd7c6ba-a89f-41d5-b47b-d3b751a2d1a5) <br>
-6.เมื่อรันชุดคำสั่งเสร็จแล้ว terminal จะแสดงผลดังรูป <br>
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/5781b985-f8db-41cd-8774-901954dbf73a) <br>
-7.ให้กดเข้าไปที่ link ของ local เมื่อกดเข้าไปแล้วขึ้นรูปภาพดังรูปแสดงว่า vue.js พร้อมใช้งานแล้ว <br>
-![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/064ae168-b4b5-423c-91f3-91330f0bbca7)
+2.เมื่อทำการติดตั้ง node.js เสร็จแล้ว ให้พิมพ์คำสั่ง npx create-next-app@latest บน terminal จากนั้นกด enter <br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/1e4de3eb-6af2-40b7-92f4-93324d1d3934)<br>
+3.จากนั้นตัว terminal จะถามว่าต้องการ install package ไหม โดยให้ตอบ y <br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/2d6fb0ed-8e22-492f-a7f3-09e85dc97d6b) <br>
+4.เมื่อ install package เสร็จแล้ว terminal จะให้เรากรอกชื่อโปรเจคและเลือก library ต่างๆ <br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/e0d0d2c3-8bd0-430b-a10b-321f0a89a55f) <br>
+5.เมื่อกรอกข้อมูลและเลือก library เสร็จแล้วระบบจะทำการสร้างโปรเจค และเมื่อโปรเจคสร้างเสร็จแล้วจะได้หน้าตาแบบนี้ <br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/c9035e1e-2311-4c2c-864e-e52dfde56cda) <br>
+6.เมื่อเราเข้าเปิดโปรเจคใน VScode จะเห็นไฟล์ต่างๆที่ระบบได้สร้างขึ้นและเป็นการเสร็จสิ้นการสร้างโปรเจค<br>
+![image](https://github.com/GFISH01/A_01/assets/141522516/422cf3cf-6f62-4c19-81cb-9190461b3da0) <br>
+
