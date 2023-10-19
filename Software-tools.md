@@ -16,7 +16,7 @@ software tools ที่เลือกใช้คือ visual studio code <br
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/a5db2910-1e75-47d7-899a-014c9ca696a1) <br>
 8.จากนั้นกด install <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/dbe1886b-8c9a-4073-8a0c-480268e7dfdf) <br>
-9.เมื่อขึ้นหน้าต่างดังรูปหมายความว่า vscode ดาวน์โหลดเสร็จแล้ว ให้กด finish <br>
+9.เมื่อขึ้นหน้าต่างดังรูปหมายความว่า VScode ดาวน์โหลดเสร็จแล้ว ให้กด finish <br>
 ![image](https://github.com/ppooh1/software-tool-preparation/assets/109036814/f83b1ea2-c99f-44fb-9555-ebee5cccb837) <br>
-10.เราสามารถเปิดใช้งาน VScode ได้เลยเท่านี้ก็เป็นอันเสร็จสิ้น <br>
+10.เราสามารถเปิดใช้งาน VScode ได้เลยแล้วเท่านี้ก็เป็นอันเสร็จสิ้นการติดตั้ง VScode <br>
 ![image](https://github.com/GFISH01/A_01/assets/141522516/cbe3e531-fa03-4e40-b0f6-b2fe416a2812) <br>
